@@ -35,12 +35,32 @@ into the same test case. it comes inbuilt in TestNG and is popularly used in dat
 17> Create new repository in github
 https://github.com/Abdul-Muj/AB_RestAPIAutomationFramework
 
-18> Git commands 
+18> Git commands below
+============
+One time commands
+=================
 git init ( to initialize local git repo)
 git config --global user.name "Abdul-Muj" ( to config git repository)
 git config --global user.email "abdular.mujeeb@gmail.com" ( to config git repository)
 
 above commands are one time setup initially.
 
+git status ( to check the status of local repo files- which to be commited)
+git add -A ( to track the untrack the files - basically we are staging the files)
+git commit  -m "commit comment" ( to commit files to local git repo)
+git remote add origin "https://github.com/Abdul-Muj/AB_RestAPIAutomationFramework.git"
+(one time command to connect local repo to remote GITHUB repo) - (Note: this only command is one time)
+
+git push -u master ( to push the changes to remote repo)
+
+From 2nd iteration to commit unchanged files 
+
+git add -A ( to track the untrack the files - basically we are staging the files)
+git commit  -m "commit comment" ( to commit files to local git repo)
+git push -u master ( to push the changes to remote repo)
+
+
+
+git remote add origin "https://github.com/Abdul-Muj/AB_RestAPIAutomationFramework.git"
 
 
