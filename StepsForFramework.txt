@@ -1,0 +1,46 @@
+My git repository link
+
+https://github.com/Abdul-Muj/AB_RestAPIAutomationFramework
+
+Steps for framework development :
+
+1> Create Maven Project in Eclipse IDE
+2> Update dependencies in pom.xml
+3> Create folder structure and packages
+4> Created Routes.java to maintain endpoint URL's
+5>Created POJO class for user module payload
+6> Created EndPoints.java class to create, read, udpate and delete operation 
+7> Created Test case for User Module.
+8> Data Driven Impplementation in framework. 
+	1. test data in excel file
+	2. Utility class to Read data from excel
+	3. DataProvider
+
+(Data Providers are a means to pass data to test scripts in testNG. 
+using DataProvider in TestNG, we can easily inject multiple values
+into the same test case. it comes inbuilt in TestNG and is popularly used in data-driven frameworks.)
+
+9> Generate an Extent Report,
+   created utility file "ExtentListenerClass"
+   TestNg.xml ;
+   
+10> Implemented Logger using LOG4J
+11> Routes.properties to maintain endpoint urls // ResourceBundle method to load properties file
+12> Execute test cases using pom.xml file // for which we added two maven plugins in pom.xml file
+13> Execute test cases through command prompt (outside eclipse) using maven build tool
+// where we installed maven in our system, set the env variables etc
+14> Install Jenkins
+15> install GIT in local
+16> GitHub - Remote Repo - Create a user account on github
+17> Create new repository in github
+https://github.com/Abdul-Muj/AB_RestAPIAutomationFramework
+
+18> Git commands 
+git init ( to initialize local git repo)
+git config --global user.name "Abdul-Muj" ( to config git repository)
+git config --global user.email "abdular.mujeeb@gmail.com" ( to config git repository)
+
+above commands are one time setup initially.
+
+
+
